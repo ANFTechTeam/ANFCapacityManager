@@ -84,7 +84,7 @@
     "resources": [
         {
             "type": "Microsoft.Logic/workflows",
-            "apiVersion": "2017-07-01",
+            "apiVersion": "2019-05-01",
             "name": "[parameters('Logic App Name')]",
             "location": "[parameters('Location')]",
             "identity": {
@@ -837,7 +837,7 @@
                                                                                     "Content-Type": "application/json"
                                                                                 },
                                                                                 "method": "PUT",
-                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[2]}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Capacity_Pool_JSON')?['name'],'/'))}_@{last(split(body('Parse_Capacity_Pool_JSON')?['name'],'/'))}?api-version=2018-03-01"
+                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[2]}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Capacity_Pool_JSON')?['name'],'/'))}_@{last(split(body('Parse_Capacity_Pool_JSON')?['name'],'/'))}?api-version=2026-01-01"
                                                                             }
                                                                         },
                                                                         "Created_Capacity_Pool_Alert": {
@@ -859,7 +859,7 @@
                                                                                     "type": "ManagedServiceIdentity"
                                                                                 },
                                                                                 "method": "GET",
-                                                                                "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2017-08-15"
+                                                                                "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2026-09-01"
                                                                             }
                                                                         },
                                                                         "Parse_Capacity_Pool_JSON": {
@@ -927,7 +927,7 @@
                                                                                                 "type": "ManagedServiceIdentity"
                                                                                             },
                                                                                             "method": "DELETE",
-                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}?api-version=2018-03-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}?api-version=2026-01-01"
                                                                                         }
                                                                                     },
                                                                                     "Deleted_Capacity_Pool_Alert": {
@@ -1020,7 +1020,7 @@
                                                                             "type": "ManagedServiceIdentity"
                                                                         },
                                                                         "method": "GET",
-                                                                        "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2017-08-15"
+                                                                        "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2026-09-01"
                                                                     }
                                                                 },
                                                                 "Parse_NetApp_Account_Details": {
@@ -1134,7 +1134,7 @@
                                                                                     "Content-Type": "application/json"
                                                                                 },
                                                                                 "method": "PUT",
-                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Volume_JSON')?['name'],'/')[0]}_@{split(body('Parse_Volume_JSON')?['name'],'/')[1]}_@{last(split(body('Parse_Volume_JSON')?['name'],'/'))}?api-version=2018-03-01"
+                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Volume_JSON')?['name'],'/')[0]}_@{split(body('Parse_Volume_JSON')?['name'],'/')[1]}_@{last(split(body('Parse_Volume_JSON')?['name'],'/'))}?api-version=2026-01-01"
                                                                             }
                                                                         },
                                                                         "Created_Volume_Alert": {
@@ -1156,7 +1156,7 @@
                                                                                     "type": "ManagedServiceIdentity"
                                                                                 },
                                                                                 "method": "GET",
-                                                                                "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2020-12-01"
+                                                                                "uri": " https://management.usgovcloudapi.net@{triggerBody()?['data']?['alertContext']?['authorization']?['scope']}?api-version=2026-09-01"
                                                                             }
                                                                         },
                                                                         "Parse_Volume_JSON": {
@@ -1450,7 +1450,7 @@
                                                                                             "type": "Microsoft.Insights/metricAlerts"
                                                                                         },
                                                                                         "method": "PUT",
-                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Volume_JSON')?['name'],'/')[0]}_@{split(body('Parse_Volume_JSON')?['name'],'/')[1]}_@{last(split(body('Parse_Volume_JSON')?['name'],'/'))}_w?api-version=2018-03-01"
+                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Volume_JSON')?['name'],'/')[0]}_@{split(body('Parse_Volume_JSON')?['name'],'/')[1]}_@{last(split(body('Parse_Volume_JSON')?['name'],'/'))}_w?api-version=2026-01-01"
                                                                                     }
                                                                                 }
                                                                             },
@@ -1487,7 +1487,7 @@
                                                                                                 "type": "ManagedServiceIdentity"
                                                                                             },
                                                                                             "method": "DELETE",
-                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[12]}?api-version=2018-03-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[12]}?api-version=2026-01-01"
                                                                                         }
                                                                                     },
                                                                                     "Deleted_Volume_Alert": {
@@ -1513,7 +1513,7 @@
                                                                                                 "type": "ManagedServiceIdentity"
                                                                                             },
                                                                                             "method": "DELETE",
-                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[12]}_w?api-version=2018-03-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[8]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[10]}_@{split(triggerBody()?['data']?['alertContext']?['authorization']?['scope'],'/')[12]}_w?api-version=2026-01-01"
                                                                                         }
                                                                                     }
                                                                                 },
@@ -1739,7 +1739,7 @@
                                                                             "type": "ManagedServiceIdentity"
                                                                         },
                                                                         "method": "GET",
-                                                                        "uri": "https://management.usgovcloudapi.net/@{variables('scope')}?api-version=2020-12-01"
+                                                                        "uri": "https://management.usgovcloudapi.net/@{variables('scope')}?api-version=2026-09-01"
                                                                     }
                                                                 },
                                                                 "Parse_Details_of_the_Resource": {
@@ -2129,7 +2129,7 @@
                                                                                     "type": "ManagedServiceIdentity"
                                                                                 },
                                                                                 "method": "GET",
-                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(variables('scope'),'/')[2]}/resourceGroups/@{split(variables('scope'),'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(variables('scope'),'/')[8]}/capacityPools/@{split(variables('scope'),'/')[10]}?api-version=2020-02-01"
+                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(variables('scope'),'/')[2]}/resourceGroups/@{split(variables('scope'),'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(variables('scope'),'/')[8]}/capacityPools/@{split(variables('scope'),'/')[10]}?api-version=2026-09-01"
                                                                             }
                                                                         },
                                                                         "Get_all_Volumes_in_Capacity_Pool": {
@@ -2144,7 +2144,7 @@
                                                                                     "type": "ManagedServiceIdentity"
                                                                                 },
                                                                                 "method": "GET",
-                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(variables('scope'),'/')[2]}/resourceGroups/@{split(variables('scope'),'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(variables('scope'),'/')[8]}/capacityPools/@{split(variables('scope'),'/')[10]}/volumes?api-version=2020-02-01&$top=500"
+                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(variables('scope'),'/')[2]}/resourceGroups/@{split(variables('scope'),'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(variables('scope'),'/')[8]}/capacityPools/@{split(variables('scope'),'/')[10]}/volumes?api-version=2022-07-01&$top=500"
                                                                             }
                                                                         },
                                                                         "If_VolumeAutoGrowMaxGibi_Volume_Tag": {
@@ -2568,7 +2568,7 @@
                                                                                                 }
                                                                                             },
                                                                                             "method": "PATCH",
-                                                                                            "uri": "https://management.usgovcloudapi.net/@{variables('scope')}?api-version=2025-03-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/@{variables('scope')}?api-version=2026-09-01"
                                                                                         }
                                                                                     }
                                                                                 }
@@ -2609,7 +2609,7 @@
                                                                                                 }
                                                                                             },
                                                                                             "method": "PATCH",
-                                                                                            "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_the_Containing_Pool')?['id']}?api-version=2020-02-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_the_Containing_Pool')?['id']}?api-version=2026-09-01"
                                                                                         }
                                                                                     },
                                                                                     "Wait_until_Pool_Status_is_Succeeded": {
@@ -2636,7 +2636,7 @@
                                                                                                         "type": "ManagedServiceIdentity"
                                                                                                     },
                                                                                                     "method": "GET",
-                                                                                                    "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_the_Containing_Pool')?['id']}?api-version=2020-12-01"
+                                                                                                    "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_the_Containing_Pool')?['id']}?api-version=2026-09-01"
                                                                                                 }
                                                                                             },
                                                                                             "Parse_Source_Pool_Status": {
@@ -2931,7 +2931,7 @@
                                                                                             "type": "ManagedServiceIdentity"
                                                                                         },
                                                                                         "method": "GET",
-                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[2]}/resourceGroups/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[8]}/capacityPools/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[10]}?api-version=2020-12-01"
+                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[2]}/resourceGroups/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[8]}/capacityPools/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[10]}?api-version=2026-09-01"
                                                                                     }
                                                                                 },
                                                                                 "Get_all_Volumes_in_Destination_Pool": {
@@ -2946,7 +2946,7 @@
                                                                                             "type": "ManagedServiceIdentity"
                                                                                         },
                                                                                         "method": "GET",
-                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[2]}/resourceGroups/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[8]}/capacityPools/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[10]}/volumes?api-version=2020-12-01&$top=500"
+                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[2]}/resourceGroups/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[4]}/providers/Microsoft.NetApp/netAppAccounts/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[8]}/capacityPools/@{split(body('Parse_Details_of_the_Resource')?['properties']?['dataProtection']?['replication']?['remoteVolumeResourceId'],'/')[10]}/volumes?api-version=2022-07-01&$top=500"
                                                                                     }
                                                                                 },
                                                                                 "Parse_Details_of_Destination_Pool": {
@@ -3193,7 +3193,7 @@
                                                                                                         }
                                                                                                     },
                                                                                                     "method": "PATCH",
-                                                                                                    "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_Destination_Pool')?['id']}?api-version=2020-02-01"
+                                                                                                    "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_Destination_Pool')?['id']}?api-version=2026-09-01"
                                                                                                 }
                                                                                             },
                                                                                             "Wait_until_Destination_Pool_Status_is_Succeeded": {
@@ -3220,7 +3220,7 @@
                                                                                                                 "type": "ManagedServiceIdentity"
                                                                                                             },
                                                                                                             "method": "GET",
-                                                                                                            "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_Destination_Pool')?['id']}?api-version=2020-12-01"
+                                                                                                            "uri": "https://management.usgovcloudapi.net/@{body('Parse_Details_of_Destination_Pool')?['id']}?api-version=2026-09-01"
                                                                                                         }
                                                                                                     },
                                                                                                     "Parse_Destination_Pool_Status": {
@@ -3556,7 +3556,7 @@
                                                 "type": "ManagedServiceIdentity"
                                             },
                                             "method": "GET",
-                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}?api-version=2020-01-01"
+                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}?api-version=2026-06-01"
                                         }
                                     },
                                     "Get_Webhook_URL_of_this_Logic_App": {
@@ -3571,7 +3571,7 @@
                                                 "type": "ManagedServiceIdentity"
                                             },
                                             "method": "POST",
-                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('logicapprg')}/providers/Microsoft.Logic/workflows/@{workflow().name}/triggers/manual/listcallbackurl?api-version=2016-06-01"
+                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('logicapprg')}/providers/Microsoft.Logic/workflows/@{workflow().name}/triggers/manual/listcallbackurl?api-version=2019-05-01"
                                         }
                                     },
                                     "Parse_SubID_Details": {
@@ -3744,7 +3744,7 @@
                                                                                 "type": "Microsoft.Insights/metricAlerts"
                                                                             },
                                                                             "method": "PUT",
-                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Individual_Existing_Pool')?['name'],'/'))}_@{last(split(body('Parse_Individual_Existing_Pool')?['name'],'/'))}?api-version=2018-03-01"
+                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Individual_Existing_Pool')?['name'],'/'))}_@{last(split(body('Parse_Individual_Existing_Pool')?['name'],'/'))}?api-version=2026-01-01"
                                                                         }
                                                                     },
                                                                     "For_each_Volume": {
@@ -3807,7 +3807,7 @@
                                                                                                 "type": "Microsoft.Insights/metricAlerts"
                                                                                             },
                                                                                             "method": "PUT",
-                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Single_Volume')?['name'],'/')[0]}_@{split(body('Parse_Single_Volume')?['name'],'/')[1]}_@{last(split(body('Parse_Single_Volume')?['name'],'/'))}?api-version=2018-03-01"
+                                                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Single_Volume')?['name'],'/')[0]}_@{split(body('Parse_Single_Volume')?['name'],'/')[1]}_@{last(split(body('Parse_Single_Volume')?['name'],'/'))}?api-version=2026-01-01"
                                                                                         }
                                                                                     },
                                                                                     "Test_if_Volume_Warning_Percent": {
@@ -3863,7 +3863,7 @@
                                                                                                         "type": "Microsoft.Insights/metricAlerts"
                                                                                                     },
                                                                                                     "method": "PUT",
-                                                                                                    "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Single_Volume')?['name'],'/')[0]}_@{split(body('Parse_Single_Volume')?['name'],'/')[1]}_@{last(split(body('Parse_Single_Volume')?['name'],'/'))}_w?api-version=2018-03-01"
+                                                                                                    "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_Single_Volume')?['name'],'/')[0]}_@{split(body('Parse_Single_Volume')?['name'],'/')[1]}_@{last(split(body('Parse_Single_Volume')?['name'],'/'))}_w?api-version=2026-01-01"
                                                                                                 }
                                                                                             }
                                                                                         },
@@ -4041,7 +4041,7 @@
                                                                                 "type": "ManagedServiceIdentity"
                                                                             },
                                                                             "method": "GET",
-                                                                            "uri": "https://management.usgovcloudapi.net/@{items('For_each_Capacity_Pool')?['id']}/volumes?api-version=2017-08-15"
+                                                                            "uri": "https://management.usgovcloudapi.net/@{items('For_each_Capacity_Pool')?['id']}/volumes?api-version=2022-07-01"
                                                                         }
                                                                     },
                                                                     "Parse_Individual_Existing_Pool": {
@@ -4243,7 +4243,7 @@
                                                                         "type": "ManagedServiceIdentity"
                                                                     },
                                                                     "method": "GET",
-                                                                    "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('monitor_rg')}/providers/Microsoft.NetApp/netAppAccounts/@{items('For_each_NetApp_Account')?['name']}/capacityPools?api-version=2017-08-15"
+                                                                    "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('monitor_rg')}/providers/Microsoft.NetApp/netAppAccounts/@{items('For_each_NetApp_Account')?['name']}/capacityPools?api-version=2026-09-01"
                                                                 }
                                                             },
                                                             "Parse_Capacity_Pools": {
@@ -4322,7 +4322,7 @@
                                                                 "type": "ManagedServiceIdentity"
                                                             },
                                                             "method": "GET",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('monitor_rg')}/providers/Microsoft.NetApp/netAppAccounts?api-version=2017-08-15"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('monitor_rg')}/providers/Microsoft.NetApp/netAppAccounts?api-version=2026-09-01"
                                                         }
                                                     },
                                                     "Parse_NetApp_Accounts": {
@@ -4498,7 +4498,7 @@
                                                                 "Content-Type": "application/json"
                                                             },
                                                             "method": "PUT",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/actionGroups/ANF_LogicAppTrigger@{variables('resourcesuffix')}?api-version=2018-03-01"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/actionGroups/ANF_LogicAppTrigger@{variables('resourcesuffix')}?api-version=2023-01-01"
                                                         }
                                                     },
                                                     "Create_Trigger_Alert_for_Capacity_Pool_Create_or_Modify": {
@@ -4572,7 +4572,7 @@
                                                                 "type": "Microsoft.Insights/ActivityLogAlerts"
                                                             },
                                                             "method": "PUT",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolModified@{variables('resourcesuffix')}?api-version=2017-04-01"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolModified@{variables('resourcesuffix')}?api-version=2026-01-01"
                                                         }
                                                     },
                                                     "Create_Trigger_Alert_for_Capacity_Pool_Deleted": {
@@ -4646,7 +4646,7 @@
                                                                 "type": "Microsoft.Insights/ActivityLogAlerts"
                                                             },
                                                             "method": "PUT",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolDeleted@{variables('resourcesuffix')}?api-version=2017-04-01"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolDeleted@{variables('resourcesuffix')}?api-version=2026-01-01"
                                                         }
                                                     },
                                                     "Create_Trigger_Alert_for_Volume_Create_or_Modify": {
@@ -4720,7 +4720,7 @@
                                                                 "type": "Microsoft.Insights/ActivityLogAlerts"
                                                             },
                                                             "method": "PUT",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeModified@{variables('resourcesuffix')}?api-version=2017-04-01"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeModified@{variables('resourcesuffix')}?api-version=2026-01-01"
                                                         }
                                                     },
                                                     "Create_Trigger_Alert_for_Volume_Deleted": {
@@ -4794,7 +4794,7 @@
                                                                 "type": "Microsoft.Insights/ActivityLogAlerts"
                                                             },
                                                             "method": "PUT",
-                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeDeleted@{variables('resourcesuffix')}?api-version=2017-04-01"
+                                                            "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeDeleted@{variables('resourcesuffix')}?api-version=2026-01-01"
                                                         }
                                                     }
                                                 },
@@ -4893,7 +4893,7 @@
                                                                                             "type": "Microsoft.Insights/metricAlerts"
                                                                                         },
                                                                                         "method": "PUT",
-                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Individual_Pool_in_Sub')?['name'],'/'))}_@{last(split(body('Parse_Individual_Pool_in_Sub')?['name'],'/'))}?api-version=2018-03-01"
+                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Pool_@{first(split(body('Parse_Individual_Pool_in_Sub')?['name'],'/'))}_@{last(split(body('Parse_Individual_Pool_in_Sub')?['name'],'/'))}?api-version=2026-01-01"
                                                                                     }
                                                                                 },
                                                                                 "For_each_Volume_in_Sub": {
@@ -4958,7 +4958,7 @@
                                                                                                     "type": "Microsoft.Insights/metricAlerts"
                                                                                                 },
                                                                                                 "method": "PUT",
-                                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[0]}_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[1]}_@{last(split(body('Parse_each_Volume_in_Sub')?['name'],'/'))}?api-version=2018-03-01"
+                                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[0]}_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[1]}_@{last(split(body('Parse_each_Volume_in_Sub')?['name'],'/'))}?api-version=2026-01-01"
                                                                                             }
                                                                                         },
                                                                                         "Parse_each_Volume_in_Sub": {
@@ -5133,7 +5133,7 @@
                                                                                                             "type": "Microsoft.Insights/metricAlerts"
                                                                                                         },
                                                                                                         "method": "PUT",
-                                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[0]}_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[1]}_@{last(split(body('Parse_each_Volume_in_Sub')?['name'],'/'))}_w?api-version=2018-03-01"
+                                                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/metricAlerts/ANF_Vol_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[0]}_@{split(body('Parse_each_Volume_in_Sub')?['name'],'/')[1]}_@{last(split(body('Parse_each_Volume_in_Sub')?['name'],'/'))}_w?api-version=2026-01-01"
                                                                                                     }
                                                                                                 }
                                                                                             },
@@ -5172,7 +5172,7 @@
                                                                                             "type": "ManagedServiceIdentity"
                                                                                         },
                                                                                         "method": "GET",
-                                                                                        "uri": "https://management.usgovcloudapi.net/@{items('For_each_Capacity_Pool_in_Sub')?['id']}/volumes?api-version=2017-08-15&$top=500"
+                                                                                        "uri": "https://management.usgovcloudapi.net/@{items('For_each_Capacity_Pool_in_Sub')?['id']}/volumes?api-version=2022-07-01&$top=500"
                                                                                     }
                                                                                 },
                                                                                 "Parse_All_Volumes_in_Sub": {
@@ -5374,7 +5374,7 @@
                                                                                     "type": "ManagedServiceIdentity"
                                                                                 },
                                                                                 "method": "GET",
-                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{items('For_each_Resource_Group_in_Sub')?['name']}/providers/Microsoft.NetApp/netAppAccounts/@{items('For_each_NetApp_Account_in_Sub')?['name']}/capacityPools?api-version=2017-08-15"
+                                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{items('For_each_Resource_Group_in_Sub')?['name']}/providers/Microsoft.NetApp/netAppAccounts/@{items('For_each_NetApp_Account_in_Sub')?['name']}/capacityPools?api-version=2026-09-01"
                                                                             }
                                                                         },
                                                                         "Parse_Capacity_Pools_in_Sub": {
@@ -5453,7 +5453,7 @@
                                                                             "type": "ManagedServiceIdentity"
                                                                         },
                                                                         "method": "GET",
-                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{items('For_each_Resource_Group_in_Sub')?['name']}/providers/Microsoft.NetApp/netAppAccounts?api-version=2017-08-15"
+                                                                        "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{items('For_each_Resource_Group_in_Sub')?['name']}/providers/Microsoft.NetApp/netAppAccounts?api-version=2026-09-01"
                                                                     }
                                                                 },
                                                                 "Parse_NetApp_Accounts_in_Sub": {
@@ -5567,7 +5567,7 @@
                                                                     "type": "ManagedServiceIdentity"
                                                                 },
                                                                 "method": "GET",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/?api-version=2020-06-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/?api-version=2026-06-01"
                                                             }
                                                         },
                                                         "Parse_Resource_Groups_in_Sub": {
@@ -5693,7 +5693,7 @@
                                                                     "type": "Microsoft.Insights/ActionGroups"
                                                                 },
                                                                 "method": "PUT",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/actionGroups/ANF_LogicAppTrigger?api-version=2018-03-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/actionGroups/ANF_LogicAppTrigger?api-version=2023-01-01"
                                                             }
                                                         },
                                                         "Create_Trigger_Alert_for_Capacity_Pool_Create_or_Modify_(Sub)": {
@@ -5761,7 +5761,7 @@
                                                                     "type": "Microsoft.Insights/ActivityLogAlerts"
                                                                 },
                                                                 "method": "PUT",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolModified?api-version=2017-04-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolModified?api-version=2026-01-01"
                                                             }
                                                         },
                                                         "Create_Trigger_Alert_for_Capacity_Pool_Deleted_(Sub)": {
@@ -5829,7 +5829,7 @@
                                                                     "type": "Microsoft.Insights/ActivityLogAlerts"
                                                                 },
                                                                 "method": "PUT",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolDeleted?api-version=2017-04-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_PoolDeleted?api-version=2026-01-01"
                                                             }
                                                         },
                                                         "Create_Trigger_Alert_for_Volume_Create_or_Modify_(Sub)": {
@@ -5897,7 +5897,7 @@
                                                                     "type": "Microsoft.Insights/ActivityLogAlerts"
                                                                 },
                                                                 "method": "PUT",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeModified?api-version=2017-04-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeModified?api-version=2026-01-01"
                                                             }
                                                         },
                                                         "Create_Trigger_Alert_for_Volume_Deleted_(Sub)": {
@@ -5965,7 +5965,7 @@
                                                                     "type": "Microsoft.Insights/ActivityLogAlerts"
                                                                 },
                                                                 "method": "PUT",
-                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeDeleted?api-version=2017-04-01"
+                                                                "uri": "https://management.usgovcloudapi.net/subscriptions/@{variables('subid')}/resourceGroups/@{variables('target_rg')}/providers/Microsoft.Insights/activityLogAlerts/ANF_VolumeDeleted?api-version=2026-01-01"
                                                             }
                                                         }
                                                     },

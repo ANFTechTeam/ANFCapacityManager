@@ -12,6 +12,7 @@
 
 ## Change Log
 
+* Dec 02, 2026 - Updated API versions used for Azure NetApp Files, Insights (alerts/action groups), resource group and Logic App calls in both the commercial and Azure Gov templates. The Azure Gov template has not been tested with the new versions; please report any issues.
 * Aug 05, 2025 - Update version for volume resize api call to 2025-03-01 (Thanks [ThomSerree](https://github.com/ThomSerree)!)
 * Apr 12, 2023 - Added $top=500 to API call to support more than 100 volumes in a single capacity pool
 * Nov 30, 2022 - Added support for ['Agent mode'](./linux/README.md). Agent mode measures volume utilization from the host and significantly reduces auto grow response time.
